@@ -4,349 +4,115 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Five Months of Us ♡</title>
-
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    background: #faf5ef;
-    color: #59483f;
-    font-family: 'DM Sans', sans-serif;
-    text-align: center;
-}
-
-.hero {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 30px;
-}
-
-.small {
-    letter-spacing: 4px;
-    text-transform: uppercase;
-    font-size: 10px;
-    color: #b58d86;
-}
-
-h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(42px, 10vw, 65px);
-    font-weight: 400;
-    margin: 25px 0;
-    color: #8d625f;
-}
-
-.subtitle {
-    font-family: 'Playfair Display', serif;
-    font-style: italic;
-    font-size: 19px;
-    color: #a9827d;
-}
-
-.heart {
-    font-size: 32px;
-    color: #c98f91;
-    margin: 25px;
-    animation: pulse 2s infinite;
-}
-
-button {
-    border: 1px solid #c99b95;
-    background: transparent;
-    color: #8d625f;
-    padding: 14px 28px;
-    border-radius: 30px;
-    font-size: 13px;
-    margin-top: 30px;
-    cursor: pointer;
-}
-
-button:hover {
-    background: #ead8d2;
-}
-
-section {
-    padding: 90px 25px;
-    max-width: 650px;
-    margin: auto;
-}
-
-h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 34px;
-    font-weight: 400;
-    color: #986e69;
-    margin-bottom: 25px;
-}
-
-p {
-    font-size: 15px;
-    line-height: 2;
-    color: #78665e;
-}
-
-.card {
-    background: #fffaf5;
-    padding: 30px;
-    border-radius: 18px;
-    margin: 18px 0;
-    box-shadow: 0 5px 25px rgba(120,80,70,0.06);
-    text-align: left;
-}
-
-.card h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: 21px;
-    font-weight: 400;
-    color: #986e69;
-    margin-bottom: 12px;
-}
-
-footer {
-    padding: 60px 20px;
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background: #faf6f0;
-  color: #65534c;
-  font-family: 'DM Sans', sans-serif;
-  text-align: center;
-  line-height: 1.8;
-}
-
-.hero {
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 35px 24px;
-}
-
-.small {
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  font-size: 10px;
-  color: #b28a83;
-}
-
-h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(48px, 12vw, 76px);
-  line-height: 1.12;
-  font-weight: 400;
-  margin: 28px 0;
-  color: #936b67;
-}
-
-.subtitle {
-  font-family: 'Playfair Display', serif;
-  font-style: italic;
-  font-size: 20px;
-  color: #aa827b;
-}
-
-.heart {
-  font-size: 35px;
-  color: #c88e91;
-  margin: 28px;
-  animation: pulse 2s infinite;
-}
-
-button {
-  border: 1px solid #c99b95;
-  background: #fffaf5;
-  color: #936b67;
-  padding: 13px 25px;
-  border-radius: 30px;
-  font-size: 13px;
-  margin-top: 30px;
-  cursor: pointer;
-}
-
-section {
-  padding: 85px 25px;
-  max-width: 620px;
-  margin: auto;
-}
-
-h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(30px, 8vw, 39px);
-  font-weight: 400;
-  line-height: 1.3;
-  color: #936b67;
-  margin: 18px 0 30px;
-}
-
-p {
-  font-size: 14px;
-  line-height: 2.1;
-  color: #786961;
-}
-
-#letter p {
-  background: #fffaf5;
-  padding: 30px 24px;
-  border-radius: 16px;
-  box-shadow: 0 8px 30px rgba(120,80,70,.05);
-  text-align: left;
-}
-
-.card {
-  background: #fffaf5;
-  padding: 28px 25px;
-  border-radius: 16px;
-  margin: 20px 0;
-  box-shadow: 0 8px 30px rgba(120,80,70,.05);
-  text-align: left;
-  border: 1px solid #f1e6df;
-}
-
-.card h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 21px;
-  font-weight: 400;
-  line-height: 1.4;
-  color: #986e69;
-  margin-bottom: 13px;
-}
-
-footer {
-  padding: 65px 20px;
-  font-family: 'Playfair Display', serif;
-  font-style: italic;
-  color: #a9827d;
-  line-height: 2;
-}
-
-@keyframes pulse {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.2); }
-}
+:root{--night:#171528;--dusk:#2b2140;--paper:#fbf4ea;--ink:#5b4a52;--rose:#e8a9a8;--gold:#f1d6a2;--mist:#cfc3d6}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(180deg,var(--night),var(--dusk) 55%,var(--night));color:var(--mist);font-family:'DM Sans',sans-serif;text-align:center;line-height:1.9;overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none}
+#stars i{position:absolute;border-radius:50%;background:var(--gold);animation:twinkle 4s ease-in-out infinite}
+main,footer{position:relative}
+h1,h2,summary,.subtitle,footer{font-family:'Playfair Display',serif;font-weight:400}
+.small{letter-spacing:3px;text-transform:uppercase;font-size:11px;color:var(--rose)}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:36px 24px}
+.moon{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;margin-bottom:34px;background:radial-gradient(circle at 35% 30%,#fff6e0,var(--gold) 60%,#d9a98f);box-shadow:0 0 70px rgba(241,214,162,.35);color:#8d5560;font:400 76px 'Playfair Display',serif}
+h1{font-size:clamp(46px,13vw,78px);line-height:1.1;color:var(--paper);margin:18px 0}
+.subtitle{font-style:italic;font-size:20px;color:var(--gold);margin-bottom:12px}
+.button{display:inline-block;margin-top:34px;padding:14px 28px;border-radius:40px;background:var(--rose);color:var(--night);text-decoration:none;font-size:14px;font-weight:500}
+section{max-width:620px;margin:auto;padding:80px 22px}
+h2{font-size:clamp(30px,8vw,40px);line-height:1.3;color:var(--paper);margin:12px 0 30px}
+.letter{background:var(--paper);color:var(--ink);text-align:left;padding:38px 28px;border-radius:6px;transform:rotate(-.6deg);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.letter p{font-size:15px;line-height:2.1;margin-bottom:20px}
+.letter p:last-child{margin:0;font-family:'Playfair Display',serif;font-style:italic;font-size:19px;color:#a45f67}
+details{text-align:left;margin-bottom:14px;border:1px solid rgba(241,214,162,.25);border-radius:16px;background:rgba(255,255,255,.05)}
+summary{list-style:none;cursor:pointer;padding:20px 22px;font-size:19px;color:var(--gold);display:flex;justify-content:space-between;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"✦";transition:transform .3s}
+details[open] summary::after{transform:rotate(180deg);color:var(--rose)}
+details p{padding:0 22px 22px;font-size:14px}
+.clocks{display:flex;justify-content:center;gap:12px;margin-top:36px}
+.clock{flex:1;max-width:170px;padding:18px 8px;border-radius:16px;background:rgba(255,255,255,.06)}
+.clock b{display:block;font:400 30px 'Playfair Display',serif;color:var(--paper)}
+footer{padding:60px 20px 80px;font-style:italic;color:var(--rose)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@keyframes twinkle{50%{opacity:.15}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#stars i{animation:none}}
 </style>
 </head>
-
 <body>
-
+<div id="stars" aria-hidden="true"></div>
+<main>
 <div class="hero">
-    <div class="small">A little celebration of us</div>
-
-    <h1>Five Months<br>of Us</h1>
-
-    <div class="subtitle">A little place for Sayangku</div>
-
-    <div class="heart">♡</div>
-
-    <p>Made with love, just for you, Jian.</p>
-
-    <button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
-        Open your little universe ♡
-    </button>
+  <div class="moon" aria-hidden="true">5</div>
+  <div class="small">A little celebration of us</div>
+  <h1>Five Months<br>of Us</h1>
+  <div class="subtitle">A little place for Sayangku</div>
+  <p>Made with love, just for you, Jian.</p>
+  <a class="button" href="#letter">Open your little universe ♡</a>
 </div>
 
 <section id="letter">
-    <div class="small">A letter for you</div>
-    <h2>Untuk Sayangku Jian</h2>
-
-    <p>
-        Five months. Maybe it doesn't sound like a long time
-        to some people, but these five months have given me
-        so many reasons to be grateful.
-        <br><br>
-        I made this little place to remind you of something
-        I hope you'll never forget: how much you mean to me.
-        <br><br>
-        Through the distance, the different time zones,
-        and everything life brings, there's one thing I want
-        you to know:
-        <br><br>
-        I'm always finding more reasons to love you.
-        <br><br>
-        Happy five months, my love. ♡
-    </p>
+  <div class="small">A letter for you</div>
+  <h2>Untuk Sayangku Jian</h2>
+  <div class="letter">
+    <p>Five months. Maybe it doesn't sound like a long time to some people, but these five months have given me so many reasons to be grateful.</p>
+    <p>I made this little place to remind you of something I hope you'll never forget: how much you mean to me.</p>
+    <p>Through the distance, the different time zones, and everything life brings, there's one thing I want you to know:</p>
+    <p>I'm always finding more reasons to love you.</p>
+    <p>Happy five months, my love. ♡</p>
+  </div>
 </section>
 
 <section>
-    <div class="small">A few things</div>
-    <h2>Things I Want You to Know</h2>
-
-    <div class="card">
-        <h3>01. My love keeps growing</h3>
-        <p>
-            I hope you never doubt how much I love you.
-            As time goes by, my love for you only grows.
-            Every day gives me another reason to choose you
-            and love you a little more.
-        </p>
-    </div>
-
-    <div class="card">
-        <h3>02. You are my blessing</h3>
-        <p>
-            Having you in my life is one of the greatest
-            blessings I've received. I'm so grateful for you.
-            You're one of the most beautiful gifts God gave
-            me this year.
-        </p>
-    </div>
-
-    <div class="card">
-        <h3>03. I'm so proud of you</h3>
-        <p>
-            I admire your courage and strength.
-            Moving to Taiwan, being far from your family,
-            and pursuing your master's degree takes so much
-            bravery. I hope you recognize how amazing you are.
-            I'm incredibly proud of you.
-        </p>
-    </div>
-
-    <div class="card">
-        <h3>04. You're always in my prayers</h3>
-        <p>
-            Even when we're far apart, I always pray for you.
-            For your studies, your happiness, your health,
-            and everything you're going through.
-            I hope life treats you gently, my love.
-        </p>
-    </div>
+  <div class="small">A few things</div>
+  <h2>Things I Want You to Know</h2>
+  <details open>
+    <summary>01. My love keeps growing</summary>
+    <p>I hope you never doubt how much I love you. As time goes by, my love for you only grows. Every day gives me another reason to choose you and love you a little more.</p>
+  </details>
+  <details>
+    <summary>02. You are my blessing</summary>
+    <p>Having you in my life is one of the greatest blessings I've received. I'm so grateful for you. You're one of the most beautiful gifts God gave me this year.</p>
+  </details>
+  <details>
+    <summary>03. I'm so proud of you</summary>
+    <p>I admire your courage and strength. Moving to Taiwan, being far from your family, and pursuing your master's degree takes so much bravery. I hope you recognize how amazing you are. I'm incredibly proud of you.</p>
+  </details>
+  <details>
+    <summary>04. You're always in my prayers</summary>
+    <p>Even when we're far apart, I always pray for you. For your studies, your happiness, your health, and everything you're going through. I hope life treats you gently, my love.</p>
+  </details>
 </section>
 
 <section>
-    <div class="small">A little reminder</div>
-    <h2>Distance Doesn't Change This</h2>
-    <p>
-        I may not always be beside you, but I hope you
-        always feel loved, supported, and appreciated.
-        <br><br>
-        You have someone cheering for you, believing in you,
-        and praying for you from miles away.
-    </p>
+  <div class="small">A little reminder</div>
+  <h2>Distance Doesn't Change This</h2>
+  <p>I may not always be beside you, but I hope you always feel loved, supported, and appreciated.</p>
+  <p>You have someone cheering for you, believing in you, and praying for you from miles away.</p>
+  <div class="clocks">
+    <div class="clock"><span class="small">My time</span><b data-zone="Asia/Jakarta">--:--</b></div>
+    <div class="clock"><span class="small">Your time</span><b data-zone="Asia/Taipei">--:--</b></div>
+  </div>
 </section>
+</main>
+<footer>Made with all my love ♡<br>Happy 5 months, Jian.</footer>
 
-<footer>
-    Made with all my love ♡<br>
-    Happy 5 months, Jian.
-</footer>
-
+<script>
+const sky = document.getElementById('stars');
+for (let i = 0; i < 70; i++) {
+  const s = document.createElement('i');
+  const size = Math.random() * 2.2 + 1;
+  s.style.cssText = `left:${Math.random()*100}%;top:${Math.random()*100}%;width:${size}px;height:${size}px;animation-delay:-${Math.random()*4}s`;
+  sky.appendChild(s);
+}
+function tick() {
+  document.querySelectorAll('[data-zone]').forEach(el => {
+    el.textContent = new Intl.DateTimeFormat('en-GB', {hour:'2-digit', minute:'2-digit', hourCycle:'h23', timeZone:el.dataset.zone}).format(new Date());
+  });
+}
+tick();
+setInterval(tick, 10000);
+</script>
 </body>
 </html>
